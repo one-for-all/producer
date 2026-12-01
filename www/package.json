@@ -1,0 +1,25 @@
+{
+  "name": "robot-producer",
+  "version": "0.1.0",
+  "description": "from a robot's CAD assembly to its bill of materials",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && rspack",
+    "start": "rspack serve --open --node-env development",
+    "prod": "rspack serve --open --node-env production",
+    "preview": "rspack preview"
+  },
+  "dependencies": {
+    "producer": "file:../pkg",
+    "three": "^0.152.0"
+  },
+  "devDependencies": {
+    "@rspack/cli": "^2.1.5",
+    "@rspack/core": "^2.1.5",
+    "@rspack/dev-server": "^2.1.0",
+    "@types/three": "^0.152.1",
+    "@wasm-tool/wasm-pack-plugin": "^1.7.0",
+    "typescript": "^7.0.2"
+  }
+}

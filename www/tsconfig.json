@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    // rspack/swc does the emitting; tsc exists purely to type-check.
+    "noEmit": true,
+    "strict": true,
+
+    "module": "esnext",
+    "target": "es2022",
+    // esnext.disposable supplies Symbol.dispose, which wasm-bindgen 0.2.126
+    // emits into pkg/index.d.ts.
+    "lib": ["es2022", "dom", "dom.iterable", "esnext.disposable"],
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"]
+}

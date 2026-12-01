@@ -1,0 +1,26 @@
+# Rust
+/target
+**/*.rs.bk
+
+# wasm-pack output
+/pkg
+/www/pkg
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Bundler / build output
+.rspack-cache/
+*.tsbuildinfo
+
+# Editors & tooling
+.vscode/
+.idea/
+*.swp
+.claude/settings.local.json
+.zed/
+
+# OS
+.DS_Store
+Thumbs.db

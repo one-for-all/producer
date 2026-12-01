@@ -1,0 +1,32 @@
+[
+  {
+    "file": "D2.5xM2x16mm_Shoulder_Bolt_T4mm",
+    "shoulder_length_mm": 16,
+    "thread_extension_mm": 4.0,
+    "thread_major_diameter_mm": 2.0,
+    "thread_pitch_mm": 0.4,
+    "volume_mm3": 110.33227954520649,
+    "total_length_mm": 22.0,
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "verified_pitch_period_mm": 0.4,
+    "verified_major_diameter_mm": 2,
+    "freecad_reopen_valid": true
+  },
+  {
+    "file": "D2.5xM2x18mm_Shoulder_Bolt_T4mm",
+    "shoulder_length_mm": 18,
+    "thread_extension_mm": 4.0,
+    "thread_major_diameter_mm": 2.0,
+    "thread_pitch_mm": 0.4,
+    "volume_mm3": 120.14975570929192,
+    "total_length_mm": 24.0,
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "verified_pitch_period_mm": 0.4,
+    "verified_major_diameter_mm": 2,
+    "freecad_reopen_valid": true
+  }
+]
